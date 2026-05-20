@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+}
+
+
+#clock {
+    font-size: 50px;
+    color: #00ffcc;
+}
+
+
+.box {
+    background: #1f2937;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+}
+
+#time {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.btn-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start {
+    background: #00c853;
+    color: white;
+}
+
+.stop {
+    background: #ff1744;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+.counter-box {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1f2937;
+    width: 180px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.counter {
+    font-size: 50px;
+    color: #00ffcc;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #d1d5db;
+}
